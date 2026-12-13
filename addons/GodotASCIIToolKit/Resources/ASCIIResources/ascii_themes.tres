@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="ASCIIThemes" format=3 uid="uid://b0hkf15hffy1g"]
+
+[ext_resource type="Script" uid="uid://7nhpsqw4uc6j" path="res://addons/GodotASCIIToolKit/Resources/ASCIIResources/ascii_themes.gd" id="1_6rabh"]
+
+[resource]
+script = ExtResource("1_6rabh")

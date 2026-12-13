@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://cwf3bewkx4tkt"]
+
+[ext_resource type="Script" uid="uid://cjn2mxq6r680e" path="res://addons/GodotASCIIToolKit/Controls/Grid/ascii_text_grid.gd" id="1_c5h7s"]
+[ext_resource type="Script" uid="uid://cgv2hu22lc24s" path="res://addons/GodotASCIIToolKit/Controls/Grid/ascii_grid_character.gd" id="2_ucmlb"]
+
+[node name="GridTest" type="Control" unique_id=1804136398]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=806717357]
+layout_mode = 0
+offset_right = 1279.0
+offset_bottom = 721.0
+color = Color(0, 0, 0, 1)
+
+[node name="ASCIITextGrid" type="Control" parent="." unique_id=1562661096]
+custom_minimum_size = Vector2(40, 48)
+anchors_preset = 0
+offset_right = 432.0
+offset_bottom = 112.0
+script = ExtResource("1_c5h7s")
+grid_width = 50
+grid_height = 5
+fill_character = "*"
+text = "**********************************************************************************************************************************************************************************************************************************************************"
+themes_names = Array[String](["simple", "double", "thick", "sharp"])
+box_type = 0
+box_chars = "│─┌┐└┘"
+metadata/_custom_type_script = "uid://cjn2mxq6r680e"
+
+[node name="ASCIIGridCharacter" type="Node" parent="." unique_id=646468149]
+script = ExtResource("2_ucmlb")
+metadata/_custom_type_script = "uid://cgv2hu22lc24s"

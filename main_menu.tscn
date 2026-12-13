@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://teu5gfeuqjx8"]
+[gd_scene format=3 uid="uid://teu5gfeuqjx8"]
 
 [ext_resource type="Script" uid="uid://cehr1hv6gtie" path="res://main_menu.gd" id="1_7vrkn"]
 [ext_resource type="Script" uid="uid://dob44nskp0ifa" path="res://addons/GodotASCIIToolKit/Controls/Buttons/ascii_boxed_text_button.gd" id="2_7vrkn"]
@@ -73,7 +73,7 @@ _data = {
 &"fade_out": SubResource("Animation_ropdf")
 }
 
-[node name="MainMenu" type="Control"]
+[node name="MainMenu" type="Control" unique_id=1471414066]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -81,7 +81,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=589800266]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -90,14 +90,14 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
-[node name="Control" type="Control" parent="."]
+[node name="Control" type="Control" parent="." unique_id=1933488604]
 modulate = Color(1, 1, 1, 0)
 anchors_preset = 0
 offset_right = 1280.0
 offset_bottom = 720.0
 script = ExtResource("1_7vrkn")
 
-[node name="ASCIIPlayButton" type="Control" parent="Control"]
+[node name="ASCIIPlayButton" type="Control" parent="Control" unique_id=1381226173]
 custom_minimum_size = Vector2(16, 32)
 layout_mode = 1
 anchors_preset = 0
@@ -111,10 +111,12 @@ mouse_default_cursor_shape = 2
 script = ExtResource("2_7vrkn")
 text = "PLAY"
 horizontal_alignment = 1
+themes_names = Array[String](["simple", "double", "thick", "sharp"])
 box_type = 0
+box_chars = "│─┌┐└┘"
 metadata/_custom_type_script = "uid://dob44nskp0ifa"
 
-[node name="ASCIIQuitButton" type="Control" parent="Control"]
+[node name="ASCIIQuitButton" type="Control" parent="Control" unique_id=2004534020]
 custom_minimum_size = Vector2(16, 32)
 anchors_preset = 0
 offset_left = 576.0
@@ -125,10 +127,10 @@ mouse_default_cursor_shape = 2
 script = ExtResource("2_7vrkn")
 text = "QUIT"
 horizontal_alignment = 1
+themes_names = Array[String](["simple", "double", "thick", "sharp"])
 box_type = 0
+box_chars = "│─┌┐└┘"
 metadata/_custom_type_script = "uid://dob44nskp0ifa"
 
-[node name="FadePlayer" type="AnimationPlayer" parent="Control"]
-libraries = {
-&"": SubResource("AnimationLibrary_qdtf2")
-}
+[node name="FadePlayer" type="AnimationPlayer" parent="Control" unique_id=953420819]
+libraries/ = SubResource("AnimationLibrary_qdtf2")
